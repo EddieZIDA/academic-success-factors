@@ -1,0 +1,10 @@
+# Environnement
+.venv/
+__pycache__/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Données regénérables
+data/processed/
+data/raw/dataset_697.zip
